@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>System Status</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <h1>System Status</h1>
+      <div id="overall-status" class="status-banner operational">
+        <span class="status-indicator"></span>
+        <span class="status-text">All Systems Operational</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="services-section">
+      <h2>Services</h2>
+      <ul class="service-list" id="service-list">
+        <li class="service-item">
+          <span class="service-name">API Services</span>
+          <span class="badge badge-operational">Operational</span>
+        </li>
+        <li class="service-item">
+          <span class="service-name">Web Dashboard</span>
+          <span class="badge badge-operational">Operational</span>
+        </li>
+        <li class="service-item">
+          <span class="service-name">Database Cluster</span>
+          <span class="badge badge-operational">Operational</span>
+        </li>
+        <li class="service-item">
+          <span class="service-name">Third-Party Integrations</span>
+          <span class="badge badge-degraded">Degraded Performance</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="incidents-section">
+      <h2>Recent Incidents</h2>
+      <div class="incident-card">
+        <div class="incident-header">
+          <span class="incident-title">API Latency Spikes</span>
+          <span class="incident-date">Today, 14:30 UTC</span>
+        </div>
+        <p class="incident-desc">We experienced brief elevated latencies in EU regions. The issue has been resolved.</p>
+        <span class="badge badge-resolved">Resolved</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Updated automatically every 60 seconds.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
