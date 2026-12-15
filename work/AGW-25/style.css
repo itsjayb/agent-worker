@@ -1,0 +1,150 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #1e293b;
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 32px 0;
+  margin-bottom: 32px;
+}
+
+.header h1 {
+  font-size: 1.75rem;
+  margin-bottom: 16px;
+}
+
+.status-banner {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.status-banner.operational {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.status-banner.degraded {
+  background-color: #fef9c3;
+  color: #854d0e;
+}
+
+.status-banner.outage {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.status-indicator {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: currentColor;
+  margin-right: 10px;
+}
+
+.services-section, .incidents-section {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+h2 {
+  font-size: 1.25rem;
+  margin-bottom: 16px;
+}
+
+.service-list {
+  list-style: none;
+}
+
+.service-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.service-item:last-child {
+  border-bottom: none;
+}
+
+.badge {
+  padding: 4px 10px;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.badge-operational {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.badge-degraded {
+  background-color: #fef9c3;
+  color: #854d0e;
+}
+
+.badge-outage {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.badge-resolved {
+  background-color: #e0f2fe;
+  color: #075985;
+}
+
+.incident-card {
+  border-top: 1px solid #f1f5f9;
+  padding-top: 16px;
+}
+
+.incident-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.incident-title {
+  font-weight: 600;
+}
+
+.incident-date {
+  color: #64748b;
+  font-size: 0.875rem;
+}
+
+.incident-desc {
+  color: #334155;
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+}
+
+.footer {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 0.875rem;
+  padding: 24px 0;
+}
