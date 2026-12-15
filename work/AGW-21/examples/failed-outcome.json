@@ -1,0 +1,15 @@
+{
+  "ticket": "AGW-15",
+  "status": "failed",
+  "summary": "Unit test suite failed after applying changes.",
+  "branch": "work/AGW-15",
+  "artifacts": [
+    "src/worker.py"
+  ],
+  "checks": {
+    "tests": "failed",
+    "lint": "passed"
+  },
+  "error": "AssertionError in tests/test_worker.py::test_retry_backoff",
+  "durationSeconds": 68
+}

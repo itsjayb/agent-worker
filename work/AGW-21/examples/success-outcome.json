@@ -1,0 +1,15 @@
+{
+  "ticket": "AGW-12",
+  "status": "completed",
+  "summary": "Added healthcheck endpoint and unit test.",
+  "branch": "work/AGW-12",
+  "artifacts": [
+    "src/health.py",
+    "tests/test_health.py"
+  ],
+  "checks": {
+    "tests": "passed",
+    "lint": "passed"
+  },
+  "durationSeconds": 42
+}

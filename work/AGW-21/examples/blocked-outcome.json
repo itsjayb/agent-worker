@@ -1,0 +1,13 @@
+{
+  "ticket": "AGW-18",
+  "status": "blocked",
+  "summary": "Cannot proceed without API credentials specification in ticket description.",
+  "branch": null,
+  "artifacts": [],
+  "checks": {},
+  "missingRequirements": [
+    "Target webhook URL environment variable name",
+    "Expected authentication header format"
+  ],
+  "durationSeconds": 11
+}
